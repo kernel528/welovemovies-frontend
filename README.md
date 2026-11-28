@@ -12,7 +12,7 @@ This is the Front End Application for the WeLoveMovies project. Follow the instr
 
 ## Current Baseline
 
-- Latest release: `3.0.6` (2026-10-24; monthly PostgreSQL refresh and reseed).
+- Latest release: `3.0.7` (2026-11-28; coordinated November Render refresh release).
 - Toolchain: Vite 7, Vitest, React 17, and Node `22.23.4`.
 - Dependabot alerts: none open (verified 2026-08-09).
 - The `2.0.0` release replaces deprecated Create React App tooling and removes
